@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Australian Terrariums · Little penguins · Koalas · Kangaroos</title>
+<meta name="description" content="Explore Australia’s coast and woodlands and watch the animals that live there in 3D.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#102124">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2056%2054%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%221.75%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20color%3D%22%23f8d79a%22%3E%0A%3Crect%20width%3D%2256%22%20height%3D%2254%22%20rx%3D%2211%22%20stroke%3D%22none%22%20fill%3D%22%23102327%22%2F%3E%3Cpath%20d%3D%22M6%2045V26a22%2022%200%201%201%2044%200v19M3%2045h50M7%2050h42%22%2F%3E%0A%3Ccircle%20cx%3D%2220%22%20cy%3D%2221%22%20r%3D%224.7%22%20fill%3D%22currentColor%22%20stroke%3D%22none%22%2F%3E%0A%3Cpath%20d%3D%22M7%2034q5-3%2010%200t10%200M7%2040q5-3%2010%200t10%200%2010%200%2012-1M18%2031q14-5%2031%204M34%2033q-1-9%206-18m-5%2010-5-6%22%2F%3E%0A%3Cpath%20d%3D%22M40%2015q-2%207%205%2012%201-8-5-12Zm-10%204q-5%201-4%209%205-4%204-9Z%22%20fill%3D%22currentColor%22%20fill-opacity%3D%22.25%22%2F%3E%0A%3C%2Fsvg%3E">
+<link rel="alternate" hreflang="ko" href="https://cynilyn.github.io/terrarium/">
+<link rel="alternate" hreflang="en" href="https://cynilyn.github.io/terrarium/en.html">
+<link rel="alternate" hreflang="x-default" href="https://cynilyn.github.io/terrarium/en.html">
+<meta property="og:url" content="https://cynilyn.github.io/terrarium/en.html">
+<meta property="og:title" content="Australian Terrariums · Little penguins · Koalas · Kangaroos">
+<meta property="og:description" content="Explore Australia’s coast and woodlands and watch the animals that live there in 3D.">
+<meta property="og:image" content="https://cynilyn.github.io/terrarium/terrarium.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root { --water:#102124; --forest:#142b27; --paper:#fff9ed; --sun:#f5d497; --muted:#bad0c9; --line:#b9d0c936; --edge:clamp(22px,4.6vw,92px);
+  color-scheme:dark; font:106.25%/1.7 system-ui,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif; word-break:keep-all; overflow-wrap:anywhere; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--paper); background:var(--water); }
+svg { display:block; width:1.26em; height:1.26em; flex:none; fill:none; stroke:currentColor; stroke-width:1.55; stroke-linecap:round; stroke-linejoin:round; }
+p, h1, h2, h3, ul { margin:0; }
+p { text-wrap:pretty; }
+a { color:inherit; text-underline-offset:4px; }
+a:focus-visible,summary:focus-visible { outline:3px solid var(--sun); outline-offset:5px; }
+h1,h2 { font:400 2rem/1.18 Georgia,Heading,"Apple Myungjo",serif; letter-spacing:-.025em; text-wrap:balance; }
+header, h1, .read, .languages, .place, .actions, .actions a { display:flex; align-items:center; }
+header { gap:clamp(26px,4vw,72px); padding:clamp(14px,2.3vh,26px) var(--edge); }
+h1 { margin-right:auto; font-size:clamp(27px,2.4vw,44px); gap:.47em; }
+h1 svg { width:1.5em; height:1.46em; color:var(--sun); stroke-width:1.65; }
+header a { text-decoration:none; }
+header a:hover, summary:hover { color:var(--sun); }
+.read { font-size:.92rem; gap:.57em; }
+.read svg { color:var(--sun); }
+.languages { flex-shrink:0; gap:1.12em; font-size:.85rem; }
+.languages b { font-weight:500; color:var(--sun); }
+.languages a { color:var(--muted); }
+.languages a:hover { text-decoration:underline; }
+.places { display:grid; grid-template-columns:repeat(var(--count),minmax(0,1fr)); }
+.scene { position:relative; isolation:isolate; display:flex; flex-direction:column; overflow:hidden; background:var(--forest); }
+.scene:first-child { background:#14232d; }
+.scene:nth-child(3) { background:#342d26; }
+picture { position:relative; display:block; width:100%; height:clamp(calc(51vw / var(--count)),max(264px,53svh),calc(83vw / var(--count))); overflow:hidden; }
+picture img { display:block; width:100%; height:100%; object-fit:cover; object-position:50% 44%; }
+picture::after { content:""; position:absolute; inset:0; background:linear-gradient(transparent 58%,#142b2780 85%,var(--forest)); }
+.scene:first-child picture::after { background:linear-gradient(transparent 52%,#14232d88 85%,#14232d); }
+.scene:nth-child(3) picture::after { background:linear-gradient(transparent 54%,#342d267d 84%,#342d26); }
+.words { display:flex; flex-direction:column; flex:1; padding:0 clamp(26px,3.8vw,86px) clamp(28px,5.5vh,74px); margin-top:clamp(-75px,-8svh,-46px); z-index:1; }
+.place { position:relative; isolation:isolate; width:fit-content; padding-inline:12px; margin-inline:-12px; font-size:.92rem; font-weight:500; gap:.38em; color:var(--sun); text-shadow:0 1px 3px #081918; }
+.place::before { content:""; position:absolute; z-index:-1; inset:-2px 0; background:#081a1bc9; filter:blur(11px); }
+.place svg { width:1.12em; }
+.scene h2 { font-size:clamp(40px,3.9vw,78px); margin:9px 0 14px; }
+.about { max-width:29em; overflow-wrap:anywhere; font-size:clamp(1rem,1.23vw,1.32rem); line-height:1.65; margin-bottom:28px; color:#f2f2e9; }
+.actions { gap:12px clamp(16px,2vw,40px); flex-wrap:wrap; margin-top:auto; }
+.actions a { gap:.56em; text-decoration:none; width:fit-content; max-width:100%; overflow-wrap:anywhere; font-weight:600; font-size:.94rem; line-height:1.35; padding-block:13px; }
+.open { background:#f5d59c; color:#172623; border-radius:28px; padding-inline:23px 26px; }
+.open svg { width:1.08em; }
+.open::after { content:""; position:absolute; inset:0; }
+.open:hover { background:#ffebbd; }
+.open:focus-visible { outline-color:white; }
+.closer { position:relative; color:var(--paper); }
+.closer:hover { text-decoration:underline; }
+.closer svg { color:var(--sun); }
+@media (prefers-reduced-motion:no-preference) and (hover:hover) {
+  picture img { transition:transform .7s ease; }
+  .scene:has(.open:hover) img { transform:scale(1.035); }
+}
+#field-notes { max-width:78rem; margin:0 auto; padding:clamp(48px,6vw,106px) var(--edge) 56px; }
+#field-notes h2 { font-size:clamp(30px,2.6vw,48px); }
+.use { max-width:54em; margin:12px 0 30px; color:var(--muted); }
+details { border-top:1px solid var(--line); }
+details:last-of-type { border-bottom:1px solid var(--line); }
+summary { cursor:pointer; display:flex; justify-content:space-between; align-items:center; padding:21px 0; gap:12px; list-style:none; font-size:1.15rem; font-weight:500; }
+summary::-webkit-details-marker { display:none; }
+summary::after { content:''; height:10px; width:10px; border-bottom:1.5px solid var(--sun); border-right:1.5px solid var(--sun); transform:rotate(45deg); margin-right:8px; }
+details[open] summary::after { transform:rotate(225deg); }
+.entries { display:grid; grid-template-columns:1fr 1fr; gap:24px 5vw; margin:10px 0 26px; }
+h3 { color:var(--sun); font-weight:600; font-size:1.02rem; line-height:1.45; margin:0 0 8px; }
+.entries p, li, .limit { color:#deebe6; font-size:.96rem; }
+.entries small, .limit { color:var(--muted); }
+.limit { margin-bottom:15px; }
+.sources, .credits { color:var(--muted); font-size:.85rem; }
+.credits { margin-top:29px; }
+.returns { margin:20px 0 32px; }
+.returns small { color:var(--muted); margin-right:1.5rem; white-space:nowrap; }
+ul { padding:0 0 24px; list-style:none; }
+li { margin-bottom:8px; }
+@media(min-width:701px) and (max-width:1150px){
+ .words { padding-inline:3.2vw; }
+ .scene h2 { font-size:clamp(34px,4vw,48px); }
+ .about { font-size:.92rem; }
+ .actions a { font-size:.86rem; }
+ .open { padding-inline:16px 18px; }
+}
+@media(max-width:880px) {
+ .read { font-size:.86rem; }
+ header { gap:24px; }
+ .actions { gap:5px 14px; }
+}
+@media(max-width:700px){
+ :root { --edge:19px; }
+ header { min-height:68px; gap:14px; padding-block:13px; }
+ h1 { font-size:clamp(22px,5.8vw,29px); gap:9px; }
+ .read { display:none; }
+ .languages { gap:12px; font-size:.8rem; }
+ .places, .entries { grid-template-columns:1fr; }
+ picture { height:clamp(184px,56vw,354px); }
+ .words { margin-top:-55px; padding:0 var(--edge) 19px; }
+ .place { font-size:.80rem; font-weight:600; }
+ .scene h2 { margin:3px 0 12px; font-size:clamp(32px,7.5vw,40px); }
+ .about { display:none; }
+ .actions { gap:16px; }
+ .actions a { min-height:42px; padding-block:10px; font-size:.84rem; }
+ .open { padding-inline:16px 19px; }
+ .use { font-size:.91rem; }
+ .entries { gap:21px; }
+ summary { font-size:1rem; padding:18px 0; }
+}
+@media(max-width:460px){
+ .languages { font-size:13px; gap:10px; }
+ :lang(en) h1 { font-size:clamp(18px,5vw,22px); gap:6px; }
+}
+@media(max-width:355px){
+ :root { --edge:13px; }
+ header { gap:8px; min-height:58px; }
+ .languages { font-size:12px; gap:8px; }
+ :lang(en) h1 { font-size:17px; }
+ .actions a { font-size:13px; }
+ .actions { gap:13px; }
+}
+</style></head><body>
+<header>
+<h1><svg viewBox="0 0 56 54" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M6 45V26a22 22 0 1 1 44 0v19M3 45h50M7 50h42"/>
+<circle cx="20" cy="21" r="4.7" fill="currentColor" stroke="none"/>
+<path d="M7 34q5-3 10 0t10 0M7 40q5-3 10 0t10 0 10 0 12-1M18 31q14-5 31 4M34 33q-1-9 6-18m-5 10-5-6"/>
+<path d="M40 15q-2 7 5 12 1-8-5-12Zm-10 4q-5 1-4 9 5-4 4-9Z" fill="currentColor" fill-opacity=".25"/>
+</svg>Australian Terrariums</h1>
+<a class="read" href="#field-notes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1Zm0 0v14M5 9q2-1 4 .2M5 13q2-1 4 .2"/></svg>Field notes</a>
+<nav class="languages" aria-label="Language"><a href="index.html" lang="ko" hreflang="ko">한국어</a> <b aria-current="true">English</b></nav>
+</header>
+<main>
+<div class="places" style="--count:3" role="group" aria-label="Choose a habitat">
+<article class="scene" id="phillip-island" aria-labelledby="title-phillip-island">
+<picture><img src="little-penguin.jpg" srcset="little-penguin-800.jpg 800w, little-penguin.jpg 1600w" sizes="(max-width: 700px) 100vw, 34vw" width="1600" height="1000" alt="A little penguin turning its head on the beach"></picture>
+<div class="words">
+<p class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg>Phillip Island</p>
+<h2 id="title-phillip-island">Little penguins</h2>
+<p class="about">At dusk, penguins gather at sea and cross the beach. Their chicks wait in burrows among the grasses.</p>
+<div class="actions">
+<a class="open" href="phillip-island.en.html" aria-label="Little penguins, Follow them home · 2.8 MB"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3.75Q5 2 6.6 3l10.2 6.1q1.5.9 0 1.8L6.6 17Q5 18 5 16.25Z" fill="currentColor" stroke="none"/></svg>Follow them home</a>
+<a class="closer" id="little-penguin" href="little-penguin.en.html" aria-label="Little penguins, Close-up · 0.6 MB"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>Close-up</a>
+</div>
+</div>
+</article>
+<article class="scene" id="cape-otway" aria-labelledby="title-cape-otway">
+<picture><img src="cape-otway.jpg" srcset="cape-otway-800.jpg 800w, cape-otway.jpg 1600w" sizes="(max-width: 700px) 100vw, 34vw" width="1600" height="1000" alt="Four koalas in three forks of a manna gum. One sleeps in the middle and a joey rides on its mother’s back on the right"></picture>
+<div class="words">
+<p class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg>Cape Otway</p>
+<h2 id="title-cape-otway">Koalas</h2>
+<p class="about">A joey peeks over its mother’s shoulder. One koala sleeps in the middle fork while another feeds on the left.</p>
+<div class="actions">
+<a class="open" href="cape-otway.en.html" aria-label="Koalas, Watch all four · 0.7 MB"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3.75Q5 2 6.6 3l10.2 6.1q1.5.9 0 1.8L6.6 17Q5 18 5 16.25Z" fill="currentColor" stroke="none"/></svg>Watch all four</a>
+
+</div>
+</div>
+</article>
+<article class="scene" id="wilsons-promontory" aria-labelledby="title-wilsons-promontory">
+<picture><img src="wilsons-promontory.jpg" srcset="wilsons-promontory-800.jpg 800w, wilsons-promontory.jpg 1600w" sizes="(max-width: 700px) 100vw, 34vw" width="1600" height="1000" alt="Eastern grey kangaroos among the grasses before sunset"></picture>
+<div class="words">
+<p class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg>Wilsons Promontory</p>
+<h2 id="title-wilsons-promontory">Kangaroos</h2>
+<p class="about">Under a low sun at Wilsons Promontory, see a joey leave the pouch and dive back in, two males box, and a female walk on five legs.</p>
+<div class="actions">
+<a class="open" href="wilsons-promontory.en.html" aria-label="Kangaroos, Watch the kangaroos in 3D · 0.7 MB"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 3.75Q5 2 6.6 3l10.2 6.1q1.5.9 0 1.8L6.6 17Q5 18 5 16.25Z" fill="currentColor" stroke="none"/></svg>Watch the kangaroos in 3D</a>
+
+</div>
+</div>
+</article>
+</div>
+<section id="field-notes">
+<h2>Field notes</h2>
+<p class="use">Select a picture to explore in 3D. Drag to move, pinch or scroll to zoom, and select an animal to follow it.</p>
+<details id="notes-phillip-island">
+<summary>How little penguins live</summary>
+<div class="entries">
+<div><h3>They come home after dark</h3>
+<p>They come back from the sea once it is dark. In 13 years of records from Phillip Island that was about 81 minutes after sunset on average. <small><a href="https://doi.org/10.1177/0748730415626010">Rodríguez et al. 2016</a></small></p></div>
+<div><h3>They cross the beach together</h3>
+<p>They wait for others at the water’s edge, and may go back into the sea if no other penguin is near. Once enough of them have gathered, they cross close together. <small><a href="https://doi.org/10.1017/S1446181118000147">Dipierro et al. 2018</a></small></p></div>
+<div><h3>One burrow is home to one family</h3>
+<p>A pair and their own chicks share a burrow. Male and female sit on the eggs for a few days each, and both of them fish. <small><a href="https://figshare.utas.edu.au/articles/thesis/23206634">Chiaradia 1999</a></small></p></div>
+<div><h3>The chicks beg outside</h3>
+<p>Some chicks older than four weeks come out about an hour before their parents arrive. They ask any adult that passes for food. <small><a href="https://figshare.utas.edu.au/articles/thesis/23206634">Chiaradia 1999</a></small></p></div>
+<div><h3>They fast while they change their feathers</h3>
+<p>Between February and April they stay on land for about 17 days while new feathers replace the old. They cannot feed in that time, so they may double their weight beforehand. <small><a href="https://www.penguins.org.au/assets/conservation/education/Nature-Notes/2024/2023_little-penguins_Nature-Note.pdf">Phillip Island Nature Parks</a></small></p></div>
+<div><h3>They are blue above and white below</h3>
+<p>Seen from the sky, the blue back blends in with the sea. Seen from under water, the white belly blends in with the bright surface. <small><a href="https://www.penguins.org.au/assets/conservation/education/Nature-Notes/2024/2023_little-penguins_Nature-Note.pdf">Phillip Island Nature Parks</a></small></p></div>
+</div>
+<p class="limit">The real beach on Phillip Island is much darker at night. Low sunlight brings out the feathers in the close-up of one penguin.</p>
+<p class="sources"><strong>Sources</strong> · <a href="https://www.penguins.org.au/assets/conservation/education/Nature-Notes/2024/2023_little-penguins_Nature-Note.pdf">Phillip Island Nature Parks</a>, <a href="https://figshare.utas.edu.au/articles/thesis/23206634">Chiaradia 1999</a>, <a href="https://doi.org/10.1177/0748730415626010">Rodríguez et al. 2016</a>, <a href="https://doi.org/10.1017/S1446181118000147">Dipierro et al. 2018</a>, <a href="https://birdlife.org.au/bird-profiles/little-penguin/">BirdLife Australia</a>, <a href="https://doi.org/10.1642/AUK-17-75.1">Colombelli-Négrel & Smale 2018</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7401515/">Chiew et al. 2020</a>, <a href="https://australian.museum/learn/animals/birds/little-penguin-eudyptula-minor/">Australian Museum</a>, <a href="https://www.penguins.org.au/assets/conservation/regulations/Coastal-Process-Study-Nov2014.pdf">Coastal study 2014</a>, <a href="https://soilhealth.ccmaknowledgebase.vic.gov.au/vro_archive/statewide/pages/water_sss_rounded_noonflower.html">Plant notes, Victoria</a></p>
+<p class="returns"><a href="phillip-island.en.html">Follow them home</a> <small>2.8 MB</small>  <a href="little-penguin.en.html">Close-up</a> <small>0.6 MB</small></p>
+</details>
+<details id="notes-cape-otway">
+<summary>How koalas live</summary>
+<div class="entries">
+<div><h3>A ride on the back</h3>
+<p>In early November 2010, 67% of the females seen in a survey patch at Cape Otway carried young on their backs. <small><a href="https://doi.org/10.1371/journal.pone.0080366">Ryan et al. 2013</a></small></p></div>
+<div><h3>Holding on with all four paws</h3>
+<p>After growing in the pouch, a joey rides on its mother’s back, gripping her fur with its forepaws and hind feet. <small><a href="https://animals.sandiegozoo.org/animals/koala">San Diego Zoo</a></small></p></div>
+<div><h3>Backing down the tree</h3>
+<p>Even on the descent a koala keeps its head up the tree and reaches down with a hind foot. <small><a href="https://ielc.libguides.com/sdzg/factsheets/koala/behavior">SDZ Library</a></small></p></div>
+<div><h3>A twig within reach</h3>
+<p>Koalas draw a twig towards them and eat a leaf from the base. They sometimes sniff it before taking a bite. <small><a href="https://digital.library.adelaide.edu.au/server/api/core/bitstreams/02357309-ab10-4e4c-ab36-9f31f214a6b5/content#page=29">Carney 2010</a></small></p></div>
+<div><h3>Asleep in the fork</h3>
+<p>Koalas can sleep for up to 20 hours a day. The koala in the middle sleeps through the movements of the other three. <small><a href="https://www.qld.gov.au/environment/plants-animals/animals/living-with/koalas/koala-information/koala-facts">Queensland</a></small></p></div>
+</div>
+<p class="limit">An imagined evening in November 2010. We placed four koalas across three forks of a single manna gum, shortened the tree and condensed their movements into a minute.</p>
+<p class="sources"><strong>Sources</strong> · <a href="https://doi.org/10.1371/journal.pone.0144348">Whisson et al. 2016</a>, <a href="https://doi.org/10.1371/journal.pone.0130657">Ellis et al. 2015</a>, <a href="https://doi.org/10.1371/journal.pone.0080366">Ryan et al. 2013</a>, <a href="https://animals.sandiegozoo.org/animals/koala">San Diego Zoo</a>, <a href="https://www.qld.gov.au/environment/plants-animals/animals/living-with/koalas/koala-information/koala-facts">Queensland</a>, <a href="https://doi.org/10.1071/AM18027">Watchorn & Whisson 2020</a>, <a href="https://koalaclancyfoundation.org.au/about-koala-eyes/">Koala Clancy · Eyes</a>, <a href="https://koalaclancyfoundation.org.au/learn-about-koalas/koala-id-presentation/">Nose markings</a>, <a href="https://www.wildlife.vic.gov.au/__data/assets/pdf_file/0026/671246/Part-B-Mammals-Chapter-5.pdf#page=5">Victorian guidelines</a>, <a href="https://ielc.libguides.com/sdzg/factsheets/koala/behavior">SDZ Library</a>, <a href="https://www.mwcec.org.au/wp-content/uploads/2021/10/31-ind-KOALA.pdf#page=7">Fauna of Australia</a>, <a href="https://digital.library.adelaide.edu.au/server/api/core/bitstreams/02357309-ab10-4e4c-ab36-9f31f214a6b5/content#page=29">Carney 2010</a>, <a href="https://doi.org/10.1002/jez.628">Crompton et al. 2010</a>, <a href="https://vicflora.rbg.vic.gov.au/flora/taxon/4986f096-0923-4a4b-8d65-fbb209ae0042">VicFlora</a>, <a href="https://www.conservationecologycentre.org/discover-us/news/restoring-grassy-woodlands-on-cape-otway">CEC 2022</a>, <a href="https://soilhealth.ccmaknowledgebase.vic.gov.au/vro_archive/coranregn_clean/pages/corangamite_landsystems_capeotway.html">Victoria · Land systems</a></p>
+<p class="returns"><a href="cape-otway.en.html">Watch all four</a> <small>0.7 MB</small></p>
+</details>
+<details id="notes-wilsons-promontory">
+<summary>How kangaroos live</summary>
+<div class="entries">
+<div><h3>They walk on five legs</h3>
+<p>At a slow walk the forelegs and the tail carry the body while both hind feet swing forward together. In red kangaroos the tail pushed forward as much as all four legs combined. <small><a href="https://doi.org/10.1098/rsbl.2014.0381">O’Connor et al. 2014</a></small></p></div>
+<div><h3>The mother decides when the joey goes out</h3>
+<p>She relaxes the pouch and lets the joey out. In more than 70 exits watched in New South Wales, only two left any doubt about who decided. <small><a href="https://hdl.handle.net/1959.11/10809">Stuart-Dick 1988</a></small></p></div>
+<div><h3>Males try their strength</h3>
+<p>They face each other and cuff with the forepaws. Then, propped on the tail, they kick with both hind feet at the belly. Most of them are small or medium-sized males. <small><a href="https://hdl.handle.net/1959.4/68141">Jaremovic 1984</a></small></p></div>
+<div><h3>They feed hard before sunset</h3>
+<p>In spring they spent 72% of the last three hours before dusk feeding, in a study in New South Wales. <small><a href="https://hdl.handle.net/1959.4/68141">Jaremovic 1984</a></small></p></div>
+</div>
+<p class="limit">The kangaroos are shown in late October, a little more than an hour before sunset. Things that happen at different times are gathered into one minute, and the trip out of the pouch and the boxing are much shorter than in life. Wind and kangaroo sounds are synthesised.</p>
+<p class="sources"><strong>Sources</strong> · <a href="https://hdl.handle.net/1959.4/68141">Jaremovic 1984</a>, <a href="https://doi.org/10.25911/r41r-qn79">Menario Costa 2021</a>, <a href="https://hdl.handle.net/1959.11/10809">Stuart-Dick 1988</a>, <a href="https://doi.org/10.1371/journal.pone.0125182">King et al. 2015</a>, <a href="https://archive.org/details/biostor-182675">Grant 1974</a>, <a href="https://doi.org/10.1093/beheco/arad070">Menario Costa et al. 2023</a>, <a href="https://www.environment.nsw.gov.au/publications/guidelines-initial-treatment-and-care-rescued-macropods">NSW guidelines 2021</a>, <a href="https://doi.org/10.1098/rsbl.2014.0381">O’Connor et al. 2014</a>, <a href="https://doi.org/10.1371/journal.pone.0147384">Cripps et al. 2016</a>, <a href="https://doi.org/10.3390/ani9080494">Hume et al. 2019</a>, <a href="https://rune.une.edu.au/web/handle/1959.11/6103">Pays et al. 2009</a>, <a href="https://doi.org/10.7554/eLife.96437">Thornton et al. 2025</a>, <a href="https://zenodo.org/records/16458685">Whelan 2008</a>, <a href="https://doi.org/10.1016/j.biocon.2025.111159">Forrester et al. 2025</a>, <a href="https://vicflora.rbg.vic.gov.au/flora/taxon/cceb9dbe-48dc-494b-84a8-8a84693b48e0">VicFlora</a>, <a href="https://www.parks.vic.gov.au/-/media/c4bf710b7e0245de8173e71ff5cbbc59.pdf">Park plan 2002</a>, <a href="https://soilhealth.ccmaknowledgebase.vic.gov.au/vro_archive/wgregn_clean/pages/wg_lf_wilson_prom.html">Sibley & Rees 1999</a></p>
+<p class="returns"><a href="wilsons-promontory.en.html">Watch the kangaroos in 3D</a> <small>0.7 MB</small></p>
+</details>
+<details>
+<summary>Good to know</summary>
+<ul>
+<li>These scenes need a browser with WebGL&nbsp;2. Image quality adjusts automatically on phones and tablets.</li>
+<li>The animals and their behaviour draw on photographs and field studies. We shortened distances and compressed time to make them easier to observe.</li>
+<li>All sounds are synthesised. They are off when you start.</li>
+</ul>
+</details>
+<p class="credits">Made with <a href="https://threejs.org/">Three.js</a> (MIT). The animals, plants and land are drawn in code. Beach sand and rock textures come from <a href="https://polyhaven.com/">Poly Haven</a> (CC0).</p>
+</section>
+</main>
+</body></html>
